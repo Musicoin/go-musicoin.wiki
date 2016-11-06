@@ -1,7 +1,6 @@
 
 # Installation
 
-```
 
 **Install NodeJS related packages**
 
