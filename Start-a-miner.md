@@ -32,3 +32,15 @@ Once it runs up, it may not sync unless you add some live nodes, we have 2 genes
 ```
 If you can't find any peers added successfully, try more [enodes](https://github.com/Musicoin/go-musicoin/wiki/Boostrap-enodes) to see if they are friendly to be your peers. 
 
+#Let's Mine
+in Geth console, create a new coinbase account:
+```
+> personal.newAccount()
+``` 
+after inputting pass code twice, you will get an address like 0x5e2121785ca34d63ebe37e15612984bfb9368878, you can start mining now with:
+```
+>miner.start()
+```
+Now you can get some syncing and DAG generating process then see miner start working. 
+(Note: Before you start mining, best exit the console and go to backup this wallet at ~/.ethereum/keystores . Save the key file to other places to make sure you can access the balance from other wallets)
+
