@@ -3,6 +3,8 @@ Get most recent [release](https://github.com/Musicoin/go-musicoin/releases):
 For example(change the URL accordingly):
 ```
 wget https://github.com/Musicoin/go-musicoin/releases/download/0.2.1/geth  
+sudo chmod +x geth
+sudo cp build/bin/geth /usr/bin
 ```
 # Option 2: Compile from source
 You may need to install [Go](https://golang.org/doc/install) if you don't have Golang in your system. 
