@@ -28,5 +28,5 @@ Once it runs up, it may not sync unless you add some live nodes, we have 2 genes
 >admin.addPeer（"enode://58703aae65e704576a95079b9814cf98f4e20294d9d21f444540c1b83d98353f1228caa7eec3fabfe52c094deffd0e33f0004e8631415a4f0d7c6fba6788bec0@104.197.56.66:30303")
 >True  
 ```
-
+If you can't find any peers added successfully, try more [enodes](https://github.com/Musicoin/go-musicoin/wiki/Boostrap-enodes) to see if they are friendly to be your peers. 
 
