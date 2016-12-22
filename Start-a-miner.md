@@ -5,6 +5,7 @@ For example(change the URL accordingly):
 wget https://github.com/Musicoin/go-musicoin/releases/download/0.2.1/geth  
 ```
 # Compile from source
+You may need to install [Go](https://golang.org/doc/install) if you don't have Golang in your system. 
 ```
 git clone https://github.com/Musicoin/go-musicoin.git
 cd go-musicoin
