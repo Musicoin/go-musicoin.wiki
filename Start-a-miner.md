@@ -1,0 +1,31 @@
+# Download released program
+Get most recent [release](https://github.com/Musicoin/go-musicoin/releases):
+For example(change the URL accordingly):
+```
+wget https://github.com/Musicoin/go-musicoin/releases/download/0.2.1/geth  
+```
+# Compile from source
+```
+git clone https://github.com/Musicoin/go-musicoin.git
+cd go-musicoin
+make geth
+```
+After it is successfully compiled, copy it so user can access it from any location of the machine.
+```
+cp build/bin/geth /usr/bin
+```
+# Run Geth for Musicoin
+```
+geth console
+```
+## adding default nodes as peers
+Once it runs up, it may not sync unless you add some live nodes, we have 2 genesis node as reference nodes but you can definitely add from other sources. 
+
+```
+>admin.addPeer("enode://ba2f6409f9894c12f5aad3471b9c4a2e7999b246af775c39f99d85b020cfc95d0b0dc6dd0985895bb2c4149cb45e4a3c17f7585be326cec293176bf81802a987@104.196.160.105:30303")
+>True
+>admin.addPeer（"enode://58703aae65e704576a95079b9814cf98f4e20294d9d21f444540c1b83d98353f1228caa7eec3fabfe52c094deffd0e33f0004e8631415a4f0d7c6fba6788bec0@104.197.56.66:30303")
+>True  
+```
+
+
