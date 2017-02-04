@@ -18,6 +18,7 @@ After it is successfully compiled, copy it so user can access it from any locati
 cp build/bin/geth /usr/bin
 ```
 # Run GMC
+```
 gmc console
 ```
 ## adding default nodes as peers
