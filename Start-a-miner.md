@@ -1,9 +1,9 @@
 # Option 1: Download released program
 Get most recent [release](https://github.com/Musicoin/go-musicoin/releases):
-For example(change the URL accordingly):
+running up GMC(change the URL accordingly):
 ```
-wget https://github.com/Musicoin/go-musicoin/releases/download/0.2.1/geth  
-sudo chmod +x geth
+wget https://github.com/Musicoin/go-musicoin/releases/download/0.2.1/gmc  
+sudo chmod +x gmc
 sudo cp build/bin/geth /usr/bin
 ```
 # Option 2: Compile from source
@@ -11,15 +11,14 @@ You may need to install [Go](https://golang.org/doc/install) if you don't have G
 ```
 git clone https://github.com/Musicoin/go-musicoin.git
 cd go-musicoin
-make geth
+make gmc
 ```
 After it is successfully compiled, copy it so user can access it from any location of the machine.
 ```
 cp build/bin/geth /usr/bin
 ```
-# Run Geth for Musicoin
-```
-geth console
+# Run GMC
+gmc console
 ```
 ## adding default nodes as peers
 Once it runs up, it may not sync unless you add some live nodes, we have 2 genesis node as reference nodes but you can definitely add from other sources. 
