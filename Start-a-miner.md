@@ -74,3 +74,19 @@ ethminer -G -F http://"IP.Address.of.Host":8545 -O wallet name here
 ```
 
 You will see ethminer generating the DAG files and work will begin. Both ethminer and gmc will alert you when a block has been accepted.
+
+###Windows quick-start
+If you want to get mining as fast as possible on a windows build, these instructions should help you along.
+
+Move the gmc.exe file to your desktop
+
+Once it's on your desktop, right click on gmc.exe, and make a shortcut.
+ 
+Once you have a shortcut made, right click the shortcut, go to properties, and in the field that says Target, tack this bit of code onto the end of it:
+```
+--rpc --rpcaddr "ip.address.goes.here" --rpcport 8545
+```
+
+Then apply the settings, close whatever instance of gmc you have up, and open the shortcut.
+
+Then run ethminer (which you learned how to configure above) after it syncs.
