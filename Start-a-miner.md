@@ -4,7 +4,7 @@ running up GMC(change the URL accordingly):
 ```
 wget https://github.com/Musicoin/go-musicoin/releases/download/0.2.1/gmc  
 sudo chmod +x gmc
-sudo cp build/bin/geth /usr/bin
+sudo cp build/bin/gmc /usr/bin
 ```
 # Option 2: Compile from source
 You may need to install [Go](https://golang.org/doc/install) if you don't have Golang in your system. 
@@ -15,7 +15,7 @@ make gmc
 ```
 After it is successfully compiled, copy it so user can access it from any location of the machine.
 ```
-cp build/bin/geth /usr/bin
+cp build/bin/gmc /usr/bin
 ```
 # Run GMC
 ```
@@ -33,7 +33,7 @@ Once it runs up, it may not sync unless you add some live nodes, we have 2 genes
 If you can't find any peers added successfully, try more [enodes](https://github.com/Musicoin/go-musicoin/wiki/Boostrap-enodes) to see if they are friendly to be your peers. 
 
 #Let's Mine
-in Geth console, create a new coinbase account:
+in Gmc console, create a new coinbase account:
 ```
 > personal.newAccount()
 ``` 
@@ -45,32 +45,32 @@ Now you can get some syncing and DAG generating process then see miner start wor
 (Note: Before you start mining, best exit the console and go to backup this wallet at ~/.ethereum/keystores . Save the key file to other places to make sure you can access the balance from other wallets)
 
 #GPU Mining
-It is possible to GPU mine this coin, although you will not be able to use the Geth interface directly to mine unless you compile it with OpenCL allowed.
+It is possible to GPU mine this coin, although you will not be able to use the GMC interface directly to mine unless you compile it with OpenCL allowed.
 
 Our best advice is to use Genoil's Ethminer, as it provides support for both Nvidia and AMD cards. 
 
-Once you have the program, you will need to set Geth to allow you to use an external miner to connect.
+Once you have the program, you will need to set GMC to allow you to use an external miner to connect.
 
 This is accomplished by the following commands:
 
 ## SOLO MINING (1 PC)
 ```
-geth --rpc --rpcaddr "127.0.0.1" --rpcport 8545
+gmc --rpc --rpcaddr "127.0.0.1" --rpcport 8545
 ```
 
-Once geth has synced with the blockchain, launch the miner using the following parameters:
+Once gmc has synced with the blockchain, launch the miner using the following parameters:
 ```
 ethminer -G -F http://127.0.0.1:8545 -O wallet name here
 ```
 
 ## SOLO MINING (LAN pool)
 ```
-geth --rpc --rpcaddr "Your.Device.Address.Here" --rpcport 8545
+gmc --rpc --rpcaddr "Your.Device.Address.Here" --rpcport 8545
 ```
 
-Once Geth has synced with the blockchain, launch the miner using the following parameters:
+Once gmc has synced with the blockchain, launch the miner using the following parameters:
 ```
 ethminer -G -F http://"IP.Address.of.Host":8545 -O wallet name here
 ```
 
-You will see ethminer generating the DAG files and work will begin. Both ethminer and geth will alert you when a block has been accepted.
+You will see ethminer generating the DAG files and work will begin. Both ethminer and gmc will alert you when a block has been accepted.
