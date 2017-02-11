@@ -44,6 +44,19 @@ after inputting pass code twice, you will get an address like 0x5e2121785ca34d63
 Now you can get some syncing and DAG generating process then see miner start working. 
 (Note: Before you start mining, best exit the console and go to backup this wallet at ~/.ethereum/keystores . Save the key file to other places to make sure you can access the balance from other wallets)
 
+# Common commands
+```
+admin.peers
+personal.newAccount()
+miner.start()
+miner.stop()
+miner.setEtherbase(YOUR_ACCOUNT)
+
+// to send funds
+web3.fromWei(eth.getBalance(eth.coinbase), "ether")
+eth.sendTransaction({from:eth.accounts[0], to:"address", value: web3.toWei(*amount*, "ether")})
+```
+
 #GPU Mining
 It is possible to GPU mine this coin, although you will not be able to use the GMC interface directly to mine unless you compile it with OpenCL allowed.
 
