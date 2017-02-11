@@ -44,3 +44,33 @@ after inputting pass code twice, you will get an address like 0x5e2121785ca34d63
 Now you can get some syncing and DAG generating process then see miner start working. 
 (Note: Before you start mining, best exit the console and go to backup this wallet at ~/.ethereum/keystores . Save the key file to other places to make sure you can access the balance from other wallets)
 
+#GPU Mining
+It is possible to GPU mine this coin, although you will not be able to use the Geth interface directly to mine unless you compile it with OpenCL allowed.
+
+Our best advice is to use Genoil's Ethminer, as it provides support for both Nvidia and AMD cards. 
+
+Once you have the program, you will need to set Geth to allow you to use an external miner to connect.
+
+This is accomplished by the following commands:
+
+## SOLO MINING (1 PC)
+```
+geth --rpc --rpcaddr "127.0.0.1" --rpcport 8545
+```
+
+Once geth has synced with the blockchain, launch the miner using the following parameters:
+```
+ethminer -G -F http://127.0.0.1:8545 -O wallet name here
+```
+
+## SOLO MINING (LAN pool)
+```
+geth --rpc --rpcaddr "Your.Device.Address.Here" --rpcport 8545
+```
+
+Once Geth has synced with the blockchain, launch the miner using the following parameters:
+```
+ethminer -G -F http://"IP.Address.of.Host":8545 -O wallet name here
+```
+
+You will see ethminer generating the DAG files and work will begin. Both ethminer and geth will alert you when a block has been accepted.
