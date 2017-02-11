@@ -7,5 +7,5 @@ After thorough testing, the maximum hashrate one can achieve on their client wit
 ##Pool Mining
 As stated above, the maximum hashrate that can be sustained by an individual client is 31 MH/s. This means if you organize or participate in a pool, it is imperative to keep the hashrate below that value until after a difficulty re-target. Failure to do so could de-synchronize the node from the blockchain and cause everyone using that node to lose work.
 
-##Renting Hahspower
+##Renting Hashpower
 Many have asked about the potential to rent hashpower in order to more effectively mine this coin. We leave the choice to do so at your discretion, but please keep in mind that if you rent more hashpower than the blockchain can currently handle, your rented miner may be de-synchronized from the blockchain, causing you to lose money and time. We will not be responsible for any loss, monetary or otherwise, that stems from this decision.
