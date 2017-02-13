@@ -52,8 +52,10 @@ miner.start()
 miner.stop()
 miner.setEtherbase(YOUR_ACCOUNT)
 
-// to send funds
+// check coinbase balance
 web3.fromWei(eth.getBalance(eth.coinbase), "ether")
+
+// to send funds
 eth.sendTransaction({from:eth.accounts[0], to:"address", value: web3.toWei(*amount*, "ether")})
 ```
 
