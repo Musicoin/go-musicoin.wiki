@@ -1,8 +1,8 @@
 # Option 1: Download released program
 Get most recent [release](https://github.com/Musicoin/go-musicoin/releases):
-running up GMC(change the URL accordingly):
+running up GMC (change the URL accordingly):
 ```
-wget https://github.com/Musicoin/go-musicoin/releases/download/0.2.1/gmc  
+wget <INSERT URL OF LATEST RELEASE HERE>  (e.g. https://github.com/Musicoin/go-musicoin/...)
 sudo chmod +x gmc
 sudo cp build/bin/gmc /usr/bin
 ```
