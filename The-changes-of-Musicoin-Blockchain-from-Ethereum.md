@@ -6,7 +6,7 @@ Musicoin is a modified version of Ethereum with more considerations on [[Musicon
 * Currency symbols: Musicoin (MC)
 * Economy:  Musiconomy (no halving )
 * Pre-allocation: 0  (100% goes to miners)
-* Genesis:  Feb. 1st, 2017  (No ICO)
+* Genesis:  Feb. 11th, 2017  (No ICO)
 * Hash algorithm: ETHash
 * Smart contract: Enabled with EVM
 
