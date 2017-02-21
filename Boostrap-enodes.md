@@ -1,7 +1,7 @@
 On final chain, you can add the following seeding nodes if you can't find peers:
 
 $ gmc console 
-> admin.addPeers("{node info below}")
+> admin.addPeer("{node info below}")
 
 enode://9f5d079dfe426b75238f011d17bb79ac019917c3ebb87b696b04cfeeb406b75aa636b265ec237cdc9115e472799b8ac91dc0b24145596fbe8a7ab35c2d840af5@35.187.221.137:30303
 
