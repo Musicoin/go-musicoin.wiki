@@ -13,8 +13,11 @@ Overworking local resources. It is no surprise that devoting hardware to intensi
 
 ##Pool Mining
 Currently, several pools exist through which miners can combine their hashrate and be rewarded in MC proportionate to their contribution.
-http://www.nomnom.technology - Operated by pcmode. 
+
+http://www.nomnom.technology - Operated by pcmode.
+
 http://musicoin.trustfarm.io/ - Operated by trustfarm.
+
 The pool owners are present in our slack channel under the handles provided in this document, and are open to questions or suggestions in the event that a miner needs additional help configuring their software to connect to the pool. More pools will be listed as they are investigated.
 
 ##Renting Hashpower
