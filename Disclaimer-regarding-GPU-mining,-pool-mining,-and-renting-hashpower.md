@@ -24,7 +24,8 @@ http://musicminers.org/ - Operated by @coryvmcs1
 
 http://neonpool.ddns.net/ - Operated by @neon
 
-http://www.rig-share.com/pools/music - Operated by @deekor
+https://coins.farm/pools/music - Operated by @deekor<BR>
+(formerly http://www.rig-share.com/pools/music)
 
 http://music.spdns.eu - Operated by @mpeon
 
