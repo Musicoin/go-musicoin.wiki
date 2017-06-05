@@ -14,6 +14,8 @@ Overworking local resources. It is no surprise that devoting hardware to intensi
 ## Pool Mining
 Currently, several pools exist through which miners can combine their hashrate and be rewarded in MC proportionate to their contribution.
 
+https://mc.coin-miners.info/  Operated by @scorpio18
+
 http://www.nomnom.technology - Operated by pcmode.
 
 http://musicoin.trustfarm.io/ - Operated by trustfarm.
