@@ -16,8 +16,6 @@ Currently, several pools exist through which miners can combine their hashrate a
 
 https://mc.coin-miners.info/  Operated by @scorpio18
 
-http://www.nomnom.technology - Operated by pcmode.
-
 http://musicoin.trustfarm.io/ - Operated by trustfarm.
 
 http://mc.minecrypto.pro/ - Operated by @grinvest
