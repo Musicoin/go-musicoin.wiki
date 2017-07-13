@@ -1,9 +1,7 @@
 You can manually add the following seeding nodes if you can't find peers:
 
 $ gmc console 
-> admin.addPeer("<enode>")
-
-(Replace `<enode>` with one of the nodes provided in the list below)
+> admin.addPeer("enode://abcde@1.2.3.4:30303")
 
 1. enode://9f5d079dfe426b75238f011d17bb79ac019917c3ebb87b696b04cfeeb406b75aa636b265ec237cdc9115e472799b8ac91dc0b24145596fbe8a7ab35c2d840af5@35.187.221.137:30303
 
