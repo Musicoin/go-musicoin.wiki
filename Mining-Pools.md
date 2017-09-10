@@ -1,24 +1,24 @@
+Currently, several pools exist through which miners can combine their hashrate and be rewarded in MC proportionate to their contribution. The Musicoin team does not officially endorse and is not a participant in any of the pools. All decisions made by the pool owners are not subject to scrutiny or discussion by the Musicoin team and. 
 
-## Pool Mining
-Currently, several pools exist through which miners can combine their hashrate and be rewarded in MC proportionate to their contribution.
+## List of Pools
 
-http://music.mypool.online @minecoins
+http://music.mypool.online operated by @minecoins
 
 http://mscams.globalmine.net operated by eros1453 
 
 http://pool.musicoin.tw  operated by @m4lorcl 
 
-https://mc.coin-miners.info/  Operated by @scorpio18
+https://mc.coin-miners.info/  operated by @scorpio18
 
-http://musicoin.trustfarm.io/ - Operated by trustfarm.
+http://musicoin.trustfarm.io/ - operated by trustfarm.
 
-http://mc.minecrypto.pro/ - Operated by @grinvest
+http://mc.minecrypto.pro/ - operated by @grinvest
 
-http://musicminers.org/ - Operated by @coryvmcs1
+http://musicminers.org/ - operated by @coryvmcs1
 
-http://neonpool.ddns.net/ - Operated by @neon
+http://neonpool.ddns.net/ - operated by @neon
 
-http://musicoin.nomnom.technology run by @Pcmode 
+http://musicoin.nomnom.technology operated by @Pcmode 
 
 https://coins.farm/pools/music - Operated by @deekor<BR>
 (formerly http://www.rig-share.com/pools/music)
@@ -27,6 +27,6 @@ http://music.spdns.eu - Operated by @mpeon
 
 https://gmc.epool.io - Operated by @etherninja
 
-https://mc.zet-tech.eu/#/ - Operated by @zet-tech
+https://mc.zet-tech.eu/#/ - Operated by @zet-tech (https://www.facebook.com/zet.tech.eu/)
 
 The pool owners are present in our slack channel under the handles provided in this document, and are open to questions or suggestions in the event that a miner needs additional help configuring their software to connect to the pool. More pools will be listed as they are investigated.
