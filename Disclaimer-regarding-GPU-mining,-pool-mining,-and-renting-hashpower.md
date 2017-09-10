@@ -14,8 +14,6 @@ Overworking local resources. It is no surprise that devoting hardware to intensi
 ## Pool Mining
 Currently, several pools exist through which miners can combine their hashrate and be rewarded in MC proportionate to their contribution.
 
-http://musicoin.nomnom.technology/#/ run by @Pcmode
-
 http://music.mypool.online @minecoins
 
 http://mscams.globalmine.net operated by eros1453 
@@ -32,6 +30,7 @@ http://musicminers.org/ - Operated by @coryvmcs1
 
 http://neonpool.ddns.net/ - Operated by @neon
 
+http://musicoin.nomnom.technology/#/ run by @Pcmode 
 https://coins.farm/pools/music - Operated by @deekor<BR>
 (formerly http://www.rig-share.com/pools/music)
 
