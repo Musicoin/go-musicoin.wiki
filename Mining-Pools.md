@@ -29,4 +29,8 @@ https://gmc.epool.io - Operated by @etherninja
 
 https://mc.zet-tech.eu/#/ - Operated by @zet-tech (https://www.facebook.com/zet.tech.eu/)
 
+https://music.dhix.com.br - Operated by @douglashipocreme
+
+https://music.reidocoin.com.br/en/ - Operated by @brunohass
+
 The pool owners are present in our slack channel under the handles provided in this document, and are open to questions or suggestions in the event that a miner needs additional help configuring their software to connect to the pool. More pools will be listed as they are investigated.
