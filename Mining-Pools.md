@@ -10,7 +10,7 @@ http://pool.musicoin.tw  operated by @m4lorcl
 
 https://mc.coin-miners.info/  operated by @scorpio18
 
-http://musicoin.trustfarm.io/ - operated by trustfarm.
+https://trustcoinmining.com/bbs/board.php?bo_table=blockchain&wr_id=9 - operated by trustfarm.
 
 http://mc.minecrypto.pro/ - operated by @grinvest
 
