@@ -35,4 +35,4 @@ https://music.reidocoin.com.br/en/ - Operated by @brunohass
 
 http://music.minerpool.net/  - Operated by music.minerpool.net
 
-The pool owners are present in our slack channel under the handles provided in this document, and are open to questions or suggestions in the event that a miner needs additional help configuring their software to connect to the pool. More pools will be listed as they are investigated.
+Please visit out slack channel over at slack.musicoin.org for interaction with the dev community.
