@@ -35,6 +35,6 @@ https://music.reidocoin.com.br/en/ - Operated by @brunohass
 
 http://music.minerpool.net/  - Operated by music.minerpool.net
 
-music.orchardcoins.com - Operated by @orchardcoins
+http://music.orchardcoins.com - Operated by @orchardcoins
 
 Please visit out slack channel over at slack.musicoin.org for interaction with the dev community.
