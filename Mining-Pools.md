@@ -1,6 +1,6 @@
 Currently, several pools exist through which miners can combine their hashrate and be rewarded in MC proportionate to their contribution. The Musicoin team does not officially endorse and is not a participant in any of the pools. All decisions made by the pool owners are not subject to scrutiny or discussion by the Musicoin team and global miners. 
 
-## List of Pools  (please also check https://minerpool.net/pools/musicoin/ )
+## List of Pools  (Billboard https://minerpool.net/pools/musicoin/ )
 
 http://music.mypool.online operated by @minecoins
 
