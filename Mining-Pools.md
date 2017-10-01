@@ -37,4 +37,8 @@ http://music.minerpool.net/  - Operated by music.minerpool.net
 
 http://music.orchardcoins.com - Operated by @orchardcoins
 
+http://unepa.com/ - Operated by Unepa
+
+https://daggerpool.com - Operated by unapt
+
 Please visit out slack channel over at slack.musicoin.org for interaction with the dev community.
