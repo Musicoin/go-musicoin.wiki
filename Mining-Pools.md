@@ -18,8 +18,6 @@ http://musicminers.org/ - operated by @coryvmcs1
 
 http://neonpool.ddns.net/ - operated by @neon
 
-http://musicoin.nomnom.technology operated by @Pcmode 
-
 https://coins.farm/pools/music - Operated by @deekor<BR>
 (formerly http://www.rig-share.com/pools/music)
 
