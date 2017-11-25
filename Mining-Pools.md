@@ -39,6 +39,16 @@ http://unepa.com/ - Operated by Unepa
 
 https://daggerpool.com - Operated by unapt
 
-http://www.drowningpool.net - Operated by Thomasmcdaniel9
+http://musicoin.miningclub.info - Operated by Rost
+
+http://music.coinminer.space - Operated by RobRoy1979
+
+http://music.minethis.ca/ - Operated by r2clan
+
+music.mining-pool.fr - Operated by @_mining-pool
+
+http://music.cryptoshift.co.za/ - Operated by https://github.com/leonvzGit
+
+http://www.drowningpool.net - Operated by @bappa
 
 Please visit out slack channel over at slack.musicoin.org for interaction with the dev community.
