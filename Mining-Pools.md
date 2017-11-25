@@ -1,5 +1,5 @@
 # The Musicoin team does not officially endorse and is not a participant in any of the pools.
-# Miners are at their own risk to join any of the below mentioned pools.
+## Miners are at their own risk to join any of the below mentioned pools.
 
 Currently, several pools exist through which miners can combine their hashrate and be rewarded in MC proportionate to their contribution. All decisions made by the pool owners are not subject to scrutiny or discussion by the Musicoin team and global miners. 
 
@@ -50,7 +50,7 @@ http://music.minethis.ca/ - Operated by r2clan
 
 music.mining-pool.fr - Operated by @_mining-pool
 
-http://music.cryptoshift.co.za/ - Operated by https://github.com/leonvzGit
+http://music.cryptoshift.co.za/ - Operated by @sauroncrypto
 
 http://www.drowningpool.net - Operated by @bappa
 
