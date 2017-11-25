@@ -39,4 +39,6 @@ http://unepa.com/ - Operated by Unepa
 
 https://daggerpool.com - Operated by unapt
 
+http://www.drowningpool.net - Operated by Thomasmcdaniel9
+
 Please visit out slack channel over at slack.musicoin.org for interaction with the dev community.
