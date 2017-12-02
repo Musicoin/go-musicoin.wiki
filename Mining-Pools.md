@@ -54,4 +54,6 @@ http://music.cryptoshift.co.za/ - Operated by @sauroncrypto
 
 http://www.drowningpool.net - Operated by @bappa
 
+https://music.2miners.com/ -  Operated by @2Miners
+
 Please visit out discord channel over at https://discord.gg/gA8gjxC for interaction with the dev community.
