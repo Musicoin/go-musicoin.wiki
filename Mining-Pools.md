@@ -56,4 +56,6 @@ http://www.drowningpool.net - Operated by @bappa
 
 https://music.2miners.com/ -  Operated by @2Miners
 
+http://music.coinpool.work - Operated by @LeChuckDE
+
 Please visit out discord channel over at https://discord.gg/gA8gjxC for interaction with the dev community.
