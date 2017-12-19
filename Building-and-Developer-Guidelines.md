@@ -1,1 +1,1 @@
-Building gmc is similar to that of go-ethereum and can be found over at https://github.com/ethereum/go-ethereum/wiki/Installation-Instructions-for-Mac.
+Building gmc is similar to that of go-ethereum and can be found over at https://github.com/ethereum/go-ethereum/wiki/.
