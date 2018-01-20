@@ -1,1 +1,0 @@
-This wiki contains information that might be requires if you're planning to start a miner, join a mining pool or check out go-musicoin in general.
