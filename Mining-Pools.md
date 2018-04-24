@@ -45,5 +45,7 @@ http://www.drowningpool.net - Operated by @bappa
 
 https://music.2miners.com/ -  Operated by @2Miners
 
+https://ucrypto.net/currency/?curr=MUSIC - Operated by ucrypto.net
+
 
 Please visit forum.musicoin.org for interacting with the community.
