@@ -47,5 +47,6 @@ https://music.2miners.com/ -  Operated by @2Miners
 
 https://ucrypto.net/currency/?curr=MUSIC - Operated by ucrypto.net
 
+https://music.p00l.org - Operated by @Devil-of-Chaos
 
 Please visit forum.musicoin.org for interacting with the community.
